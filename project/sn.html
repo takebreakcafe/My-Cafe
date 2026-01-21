@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+      <!--هنا الخلفية و الصور -->
+<head> <title> snaks  </title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap"rel="stylesheet">
+   <link rel="icon" href="images\icons\theme.png" type="image/png">
+ <style>
+     body {  
+      font-family: 'Great Vibes', cursive;
+      background-image: url('Cafe.jpg'); 
+             background-size: cover; 
+             background-repeat: no-repeat; 
+             background-attachment: fixed;
+             background-position: center;
+            
+    } 
+     .button {background-color:#e0b983;
+color:white;
+padding:15px 32px;
+text-decoration:none;
+display:inline-block;
+font-size:25px;
+margin:4px 2px;
+cursor:pointer;
+border-radius: 8px;}
+img {
+  border-radius: 15px;
+}
+
+
+.image-container .info {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  display: none;
+  z-index: 1;
+}
+
+.image-container:hover .info {
+  display: block;
+}
+h3{
+    
+ color: beige;
+}
+p{
+  color: beige;  
+}
+label {
+  color:#e0b983; 
+  font-size: 18px;
+  font-weight: bold;  
+}
+h4{
+  color:#e0b983;
+}
+  @media (max-width: 768px) {
+    h1 {
+      font-size: 24px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+
+    video {
+      width: 100%;
+    }
+</style>
+ </head>
+<body dir="rtl"> 
+       <input type="text" placeholder="ابحث هنا">
+    <input type="submit" value="بحث">
+      <h1 style="color:#e0b983">الحلويات</h1>
+
+      <div class="image-container">
+                <img src= "images\sweets\Caramel Apple Cupcakes .jpg"  width="150" height="150">
+                
+            </div>
+<h3>Caramel Apple Cupcake</h3>
+
+
+
+<p>price: 2000 SDG</p>
+<button>Add to Cart</button>
+<hr>
+ <div class="image-container">
+                <img src= "images\sweets\Carrot Bundt Cake.jpg"  width="150" height="150">
+                
+            </div>
+<h3>Carrot Bundt Cake</h3>
+
+
+
+<P>price: 1000 SDG</P>
+<button>Add to Cart</button>
+<hr>
+ <div class="image-container">
+                <img src=  "images\sweets\Tiramisu Cupcakes.jpg"  width="150" height="150">
+                
+            </div>
+
+<h3>Tiramisu Cupcakes</h3>
+
+
+<p>price: 5000 SDG</p>
+<button>Add to Cart</button>
+<hr>
+ <div class="image-container">
+                <img src= "images\sweets\Chocolate Fudge Cake jpg.jpg"  width="150" height="150">
+                
+            </div>
+<h3>Chocolate Fudge Cake</h3>
+
+<p>price: 2500 SDG</p>
+<button>Add to Cart</button>
+<hr>
+ <div class="image-container">
+                <img src= "images\sweets\Pumpkin Cupcakes .jpg"  width="150" height="150">
+               
+            </div>
+
+<h3>Pumpkin Cupcakes </h3>
+<p> price: 3000 SDG</p>
+<button>Add to Cart</button>
+<hr>
+ <div class="image-container">
+                <img src= "images\sweets\Cranberry Chocolate Sweet Rolls .jpg"  width="150" height="150">
+               
+            </div>
+
+<h3>Cranberry Chocolate Sweet Rolls</h3>
+<p>price:3500 SDG</p>
+<button>Add to Cart</button>
+<hr>
+ <div class="image-container">
+                <img src= "images\sweets\Raspberry Chocolate Tart .jpg"  width="150" height="150">
+                
+            </div>
+
+<h3> Strawberry Chocolate Tart </h3>
+<p>price: 4000 SDG</p>
+<button>Add to Cart</button>
+<hr>
+ <div class="image-container">
+                <img src= "images\sweets\Kiwi Lime Pie.jpg"  width="150" height="150">
+               
+            </div>
+
+<h3>Kiwi Lime Pie</h3>
+<p>price: 5500 SDG</p>
+<button>Add to Cart</button>
+<hr>
+ <h3> هل تريد اضافة ؟</h3>
+
+  <input id="ِAdd1" type="checkbox" name="coffee " value="صوص شوكولاتة"/>
+                   <label for="ِAdd1" >صوص شوكولاتة </label>
+
+             </div>
+              <div> 
+                <input id="Add2" type="checkbox" name="coffee " value="صوص كراميل" />
+                   <label for="Add2" >صوص كراميل </label>
+
+             </div>
+              <div> 
+                <input id="Add3" type="checkbox" name=" coffee " value="صوص فراولة" />
+                   <label for="Add3">صوص فراولة </label>
+             </div> 
+             <div> 
+                <input id="Add4" type="checkbox" name=" coffee " value=" مكسرات" />
+                   <label for="Add4">مكسرات</label>
+             </div> 
+             <div> 
+                <input id="Add5" type="checkbox" name=" coffee" value=" بسكويت " />
+                   <label for="Add5"> بسكويت </label>
+             </div> 
+              <div>  
+                <h3>اختر مقاس طلبك  </h3>
+                <input id="siz1" type="radio" name="coffee" value="كبير" />
+                   <label for="siz1" >كبير </label>
+
+             </div>
+              <div> 
+                <input id="siz2" type="radio" name="coffee" value="وسط" />
+                   <label for="siz2" >وسط </label>
+
+             </div>
+              <div> 
+                <input id="siz3" type="radio" name="coffee" value="صغير" />
+                   <label for="siz3">صغير  </label>
+             </div> 
+             <h1><font color="white" >قائمة الاصناف ومسببات الحساسية المحتملة</font></h1>
+  <table border="1">
+    <thead>
+      
+      <tr>
+        <th><font color="white">الصنف</font></th>
+        <th><font color="white">مسببات الحساسية المحتملة</font></th>
+      </tr>
+      <thead>
+        <tbody>
+          <tr>
+      <td><font color="white">Caramel Apple Cupcake</font></td>
+      <td><font color="white">البيض,المكسرات,الحليب,القمح</font></td>
+      </tr>
+          <tr>
+            <td><font color="white"> Carrot Bundt Cake</font></td>
+            <td><font color="white">البيض, الحليب , القمح ,المكسرات</font></td>
+          </tr>
+          <tr>
+            <td><font color="white">Chocolate Fudg Cake</font></td>
+            <td><font color="white">بيضو حليب ,قمح,كاكاو,مكسرات</font></td>
+          </tr>
+          <tr>
+            <td><font color="white">Cupcake</font></td>
+            <td><font color="white">بيض,حليب,قمح,مكسرات</font></td>
+          </tr>
+          <tr>
+            <td><font color="white"> Chocolate Tart</font></td>
+            <td><font color="white">بيض,حليب,قمح,كاكاو,فراولة</font></td>
+          </tr>
+          <tr>
+            <td><font color="white"> lime pie</font></td>
+            <td><font color="white">البيض,الحليب,القمح,الكيوي</font></td>
+          </tr>
+          </tbody>
+        </table>
+ 
+<h4>الطلب باسم</h4>
+<input type="text">             
+<h4>الرجاء ادخال رقم الهاتف</h4>
+<input type="tel">
+<h4>الرجاء ادخال موقعك</h4>
+<input type="text">
+
+<br></br>
+<a  href="  menu.html " class="button" style= "font-size:15px;" >   العودة </a> <br/>
+<a  href="  menu.html " class="button" style= "font-size:15px;" >   طلب المزيد </a> &nbsp; &nbsp;  <a  href="  end.html " class="button" style= "font-size:15px;" >   تأكيد الطلب </a>
+</div>
+
+
+
+</body>
+</html>
